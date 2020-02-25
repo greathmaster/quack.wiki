@@ -16,7 +16,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-messages
+## messages
 | `column name`     | `data type` | `details`                          |
 |-------------------|-------------|------------------------------------|
 | id                | integer     | not null, primary key              |
