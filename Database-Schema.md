@@ -42,3 +42,11 @@
 * channel_id references channels
 * index on [:channel_id, :user_id], unique: true
 
+##channels
+| `column_name` | `data_type` | `details`                      |
+|---------------|-------------|--------------------------------|
+| id            | integer     | not null, primary key          |
+| name          | text        | not null                       |
+| owner_id      | integer     | not null, indexed, foreign key |
+
+* owner_id references users
