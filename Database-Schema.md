@@ -64,3 +64,16 @@
 | updated_at    | datetime    | not null                       |
 
 * owner_id references users
+
+## workspaces_channels
+| `column_name` | `data_type` | `details`                      |
+|---------------|-------------|--------------------------------|
+| id            | integer     | not null, primary key          |
+| workspace_id  | integer     | not null, indexed, foreign key |
+| channel_id    | integer     | not null, indexed, foreign key |
+| created_at    | datetime    | not null                       |
+| updated_at    | datetime    | not null                       |
+
+* workspace_id references workspaces
+* channel_id references channels
+* index on [:workspace_id, :user_id], unique: true
