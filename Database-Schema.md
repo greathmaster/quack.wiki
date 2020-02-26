@@ -42,11 +42,25 @@
 * channel_id references channels
 * index on [:channel_id, :user_id], unique: true
 
-##channels
+## channels
 | `column_name` | `data_type` | `details`                      |
 |---------------|-------------|--------------------------------|
 | id            | integer     | not null, primary key          |
 | name          | text        | not null                       |
 | owner_id      | integer     | not null, indexed, foreign key |
+| created_at    | datetime    | not null                       |
+| updated_at    | datetime    | not null                       |
+
+* owner_id references users
+
+## workspaces
+| `column_name` | `data_type` | `details`                      |
+|---------------|-------------|--------------------------------|
+| id            | integer     | not null, primary key          |
+| name          | text        | not null                       |
+| url           | text        | not null                       |
+| owner_id      | integer     | not null, indexed, foreign key |
+| created_at    | datetime    | not null                       |
+| updated_at    | datetime    | not null                       |
 
 * owner_id references users
