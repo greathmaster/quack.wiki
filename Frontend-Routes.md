@@ -10,11 +10,11 @@ FrontEnd Routes
     * ChannelMessages
     * MessageBar
 
-* / 
+* `/`
   * Home
-* /login 
+* `/login `
   * LoginForm
-* /signup
+* `/signup`
   * SignupForm
-* /channel/channelId
+* `/channel/channelId`
   * ChannelMessages
