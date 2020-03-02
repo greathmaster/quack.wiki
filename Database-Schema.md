@@ -21,13 +21,13 @@
 |-------------------|-------------|------------------------------------|
 | id                | integer     | not null, primary key              |
 | content           | string      | not null                           |
-| receiverable_id   | integer     | not null, indexed                  |
-| receiverable_type | string      | not null, indexed [users, channel] |
+| channel_id        | integer     | not null, indexed                  |
 | owner_id          | integer     | not null, indexed                  |
 | created_at        | datetime    | not null                           |
 | updated_at        | datetime    | not null                           |
 
-* polymorphic between channel table and users table.
+* user_id references users
+* channel_id references channels
 
 ## users_channels
 | `column name` | `data type` | `details`                      |
@@ -48,6 +48,7 @@
 | id            | integer     | not null, primary key          |
 | name          | text        | not null                       |
 | owner_id      | integer     | not null, indexed, foreign key |
+| private       | boolean     | [true, false]: default: false  |
 | created_at    | datetime    | not null                       |
 | updated_at    | datetime    | not null                       |
 
