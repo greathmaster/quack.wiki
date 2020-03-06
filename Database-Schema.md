@@ -22,11 +22,11 @@
 | id                | integer     | not null, primary key              |
 | content           | string      | not null                           |
 | channel_id        | integer     | not null, indexed                  |
-| owner_id          | integer     | not null, indexed                  |
+| sender_id         | integer     | not null, indexed                  |
 | created_at        | datetime    | not null                           |
 | updated_at        | datetime    | not null                           |
 
-* user_id references users
+* sender_id references users
 * channel_id references channels
 
 ## users_channels
